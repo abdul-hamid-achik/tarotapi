@@ -52,3 +52,12 @@
 .flaskenv*
 !.env.project
 !.env.vault
+
+# Never copy local secrets into the image (docker-compose mounts them at runtime)
+/secrets
+/config/openai_api_key.txt
+**/*api_key*.txt
+**/.env*
+**/*.pem
+**/*.key
+/trust-policy.json
