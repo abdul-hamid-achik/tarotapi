@@ -58,6 +58,8 @@
 /config/openai_api_key.txt
 **/*api_key*.txt
 **/.env*
+!.env.project
+!.env.vault
 **/*.pem
 **/*.key
 /trust-policy.json
